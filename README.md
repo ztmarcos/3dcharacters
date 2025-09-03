@@ -1,143 +1,142 @@
-# 🧱 3D LEGO Character Collection
+# 🎭 3D LEGO Characters Collection
 
-Una aplicación React 3D que presenta **10 personajes LEGO únicos** que puedes rotar, posicionar y escalar en tiempo real. Cada personaje tiene colores únicos, accesorios especiales y características distintivas.
+Una aplicación React interactiva que presenta una colección de 10 personajes LEGO únicos en 3D, con sistema de generación aleatoria y controles interactivos.
 
-## ✨ Características Principales
+## ✨ Características
 
-- 🎭 **10 Personajes Únicos**: Desde superhéroes hasta aliens, cada uno con su propio estilo
-- 🎨 **Colores Personalizados**: Cada personaje tiene su propia paleta de colores
-- 🎒 **Accesorios Especiales**: Capas, espadas, coronas, alas, y mucho más
-- 🎮 **Controles Interactivos**: Ajusta posición, rotación y escala en tiempo real
-- 🖱️ **Controles de Cámara**: Órbita, zoom y paneo con el mouse
-- ✨ **Animaciones Suaves**: Cada personaje tiene su propia animación flotante
-- 🎯 **Sistema de Selección**: Haz clic en cualquier personaje para seleccionarlo
-- 📱 **Diseño Responsivo**: Funciona en escritorio y dispositivos móviles
+- **10 Personajes Únicos**: Cada personaje tiene colores, accesorios y personalidades distintas
+- **Renderizado 3D**: Utiliza Three.js con React Three Fiber para gráficos 3D fluidos
+- **Sistema Aleatorio**: Genera personajes al azar y acumula múltiples en pantalla
+- **Controles Interactivos**: Ajusta posición, rotación y escala de cada personaje
+- **Modo Edición**: Activa/desactiva controles para manipular personajes
+- **Interfaz Intuitiva**: Paneles de control organizados y fáciles de usar
+- **Accesorios Dinámicos**: Cada personaje puede tener capas, máscaras, espadas, alas y más
 
-## 🎭 Los 10 Personajes
+## 🚀 Tecnologías Utilizadas
 
-1. **🧙‍♂️ Superhéroe Clásico** - El héroe original con colores vibrantes
-2. **🥷 Ninja Oscuro** - Maestro de las sombras
-3. **👑 Princesa Espacial** - Exploradora de las estrellas
-4. **🤖 Robot Futurista** - Máquina del mañana
-5. **🏴‍☠️ Pirata Aventurero** - Buscador de tesoros
-6. **🔮 Mago Místico** - Guardián de la magia
-7. **🏃‍♂️ Deportista Extremo** - Campeón de la adrenalina
-8. **🧪 Científico Loco** - Genio inventor
-9. **⚔️ Vikingo Feroz** - Guerrero del norte
-10. **👽 Alien Amigable** - Visitante de otro mundo
+- **React 18** - Framework de interfaz de usuario
+- **Three.js** - Biblioteca de gráficos 3D
+- **React Three Fiber** - Integración de React con Three.js
+- **React Three Drei** - Utilidades y helpers para React Three Fiber
+- **Vite** - Herramienta de construcción rápida
 
-## 🚀 Cómo Usar
+## 📦 Instalación
 
-### Selección de Personajes
-- **Panel Izquierdo**: Lista de todos los personajes disponibles
-- **Haz Clic**: Selecciona cualquier personaje para controlarlo
-- **Información**: Ve descripción y accesorios de cada personaje
+1. **Clona el repositorio**
+   ```bash
+   git clone https://github.com/ztmarcos/3dcharacters.git
+   cd 3dcharacters
+   ```
 
-### Controles del Personaje
-- **Posición**: Mueve el personaje por toda la pantalla (X, Y, Z)
-- **Rotación**: Rota en todos los ejes con indicadores de grados
-- **Escala**: Redimensiona de 0.1x a 3x
-- **Restablecer**: Vuelve a la posición original del personaje
+2. **Instala las dependencias**
+   ```bash
+   npm install
+   ```
 
-### Controles de Cámara
-- **Rotar**: Clic izquierdo + arrastrar para rotar alrededor del personaje
-- **Zoom**: Rueda del mouse para acercar/alejar
-- **Mover**: Clic derecho + arrastrar para mover la vista
+3. **Ejecuta la aplicación**
+   ```bash
+   npm run dev
+   ```
 
-## 🛠️ Tecnologías Utilizadas
+4. **Abre tu navegador**
+   - La aplicación se abrirá automáticamente en `http://localhost:3000`
 
-- **React 18** con hooks modernos
-- **Three.js** para gráficos 3D
-- **React Three Fiber** para integración con React
-- **React Three Drei** para ayudantes útiles
-- **Vite** para desarrollo rápido y construcción
+## 🎮 Cómo Usar
 
-## 📁 Estructura del Proyecto
+### Controles Básicos
+- **Mouse**: Arrastra para rotar la cámara
+- **Scroll**: Zoom in/out
+- **Click**: Selecciona personajes
+
+### Panel Izquierdo - Selector de Personajes
+- **🎲 Generar Aleatorio**: Crea un personaje aleatorio
+- **➕ Agregar Otro**: Añade otro personaje aleatorio (acumula en pantalla)
+- **👥 Reset**: Muestra todos los personajes
+- **👁️/🙈**: Botones individuales para ocultar/mostrar cada personaje
+
+### Panel Derecho - Controles del Personaje
+- **✏️ Editar**: Activa el modo de edición para manipular el personaje seleccionado
+- **Posición**: Ajusta X, Y, Z del personaje
+- **Rotación**: Controla la rotación en cada eje
+- **Escala**: Cambia el tamaño del personaje
+- **🔄 Restablecer**: Vuelve a la configuración por defecto
+
+## 🎨 Personajes Disponibles
+
+1. **Guerrero Clásico** - Espada y escudo
+2. **Mago Misterioso** - Capa y varita
+3. **Explorador Aventurero** - Mochila y brújula
+4. **Científico Loco** - Bata de laboratorio y gafas
+5. **Pirata Valiente** - Parche en el ojo y sombrero
+6. **Caballero Noble** - Armadura y casco
+7. **Ninja Silencioso** - Máscara y capucha
+8. **Astronauta Espacial** - Casco espacial y alas
+9. **Arquero Élfico** - Arco y flechas
+10. **Robot Futurista** - Antenas y luces LED
+
+## 🔧 Estructura del Proyecto
 
 ```
 src/
 ├── components/
-│   ├── EnhancedLegoCharacter.jsx  # Personaje 3D mejorado
-│   ├── ControlPanel.jsx           # Panel de controles
-│   ├── CharacterSelector.jsx      # Selector de personajes
-│   └── LegoCharacter.jsx          # Personaje original (legacy)
+│   ├── CharacterSelector.jsx    # Selector de personajes y controles aleatorios
+│   ├── ControlPanel.jsx         # Panel de controles de posición/rotación/escala
+│   ├── EnhancedLegoCharacter.jsx # Personaje LEGO con accesorios dinámicos
+│   └── LegoCharacter.jsx        # Personaje LEGO básico
 ├── data/
-│   └── characters.js              # Configuración de personajes
-├── App.jsx                        # Componente principal
-└── main.jsx                       # Punto de entrada de React
+│   └── characters.js            # Configuración de todos los personajes
+├── App.jsx                      # Componente principal de la aplicación
+└── main.jsx                     # Punto de entrada de React
 ```
 
-## 🎨 Personalización
+## 🎯 Funcionalidades Principales
 
-### Modificar Personajes Existentes
-Edita `src/data/characters.js` para:
-- Cambiar colores de cada personaje
-- Modificar accesorios
-- Ajustar posiciones iniciales
-- Agregar nuevas descripciones
+### Sistema de Generación Aleatoria
+- Selecciona personajes al azar de la colección
+- Mantiene personajes anteriores visibles al generar nuevos
+- Permite acumular múltiples personajes en pantalla
 
-### Crear Nuevos Personajes
-1. Agrega un nuevo objeto al array `characters`
-2. Define colores únicos para cada parte del cuerpo
-3. Especifica accesorios especiales
-4. Configura posición, rotación y escala inicial
+### Gestión de Visibilidad
+- Control individual de visibilidad para cada personaje
+- Funciona tanto en modo normal como en modo aleatorio
+- Botones intuitivos para ocultar/mostrar
 
-### Modificar Accesorios
-Edita `src/components/EnhancedLegoCharacter.jsx` para:
-- Agregar nuevos tipos de accesorios
-- Cambiar geometrías de accesorios
-- Modificar materiales y efectos
+### Controles de Transformación
+- Posicionamiento preciso en 3D
+- Rotación controlada en todos los ejes
+- Escalado proporcional
+- Modo de edición para activar/desactivar controles
 
-## 🌟 Características Avanzadas
+## 🐛 Solución de Problemas
 
-- **Sistema de Selección**: Cada personaje se puede seleccionar individualmente
-- **Controles Sincronizados**: Los controles se actualizan automáticamente al cambiar de personaje
-- **Animaciones Únicas**: Cada personaje tiene su propia animación flotante
-- **Indicador Visual**: El personaje seleccionado se resalta con un anillo dorado
-- **Interactividad**: Haz clic en cualquier personaje para seleccionarlo
+### Imágenes Parpadeando
+- Asegúrate de que el navegador soporte WebGL
+- Verifica que no haya conflictos de memoria
 
-## 🚀 Instalación y Uso
+### Controles No Responden
+- Activa el modo de edición con el botón "✏️ Editar"
+- Verifica que un personaje esté seleccionado
 
-### Prerrequisitos
-- Node.js (versión 16 o superior)
-- npm o yarn
-
-### Instalación
-```bash
-npm install
-```
-
-### Ejecutar la Aplicación
-```bash
-npm run dev
-```
-
-La aplicación se abrirá en tu navegador en `http://localhost:3000`
-
-### Construir para Producción
-```bash
-npm run build
-```
-
-## 🌐 Compatibilidad del Navegador
-
-Esta aplicación funciona mejor en navegadores modernos que soporten:
-- WebGL
-- Características JavaScript ES6+
-- CSS Grid y Flexbox
-
-## 📝 Licencia
-
-Este proyecto es de código abierto y está disponible bajo la Licencia MIT.
+### Rendimiento Lento
+- Reduce el número de personajes visibles simultáneamente
+- Cierra otras pestañas del navegador
 
 ## 🤝 Contribuir
 
-¡Siéntete libre de enviar issues, solicitudes de características o pull requests para mejorar este proyecto!
+1. Fork el proyecto
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
 
-## 🎯 Próximas Características
+## 📝 Licencia
 
-- [ ] Animaciones más complejas para cada personaje
-- [ ] Sistema de partículas para efectos especiales
-- [ ] Exportación de personajes en diferentes formatos
-- [ ] Modo de edición de personajes en tiempo real
-- [ ] Biblioteca de accesorios expandible
+Este proyecto está bajo la Licencia MIT. Ver `LICENSE` para más detalles.
+
+## 👨‍💻 Autor
+
+**ztmarcos** - [GitHub](https://github.com/ztmarcos)
+
+---
+
+¡Disfruta explorando y personalizando tu colección de personajes LEGO 3D! 🎭✨
